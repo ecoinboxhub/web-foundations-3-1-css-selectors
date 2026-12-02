@@ -4,7 +4,7 @@ Assignment number: 3.1 — Style an HTML Page and Prove Your Selectors
 GitHub repository URL: https://github.com/ecoinboxhub/web-foundations-3-1-css-selectors
 Live preview URL: https://ecoinboxhub.github.io/web-foundations-3-1-css-selectors/
 Compulsory platform: X (assignment 3.1 requirement). Note: the course Social Posting Policy also asks for one public post on each of X, LinkedIn, Instagram, Facebook and TikTok plus two final launch posts; only X is graded for THIS assignment.
-Direct social post URL: PENDING — I cannot post to X from this environment (no X credentials / no X tool). Ready-to-post draft + images below; student publishes and pastes the DIRECT post URL here. Public X account acceptable; no personal identification required.
+Direct social post URL: PENDING — I cannot post to X from this environment (no X credentials / no X tool). Ready-to-post draft + images below; student publishes and pastes the DIRECT post URL here. Public X account acceptable; no personal identification required. Provided X accounts: https://x.com/ecoinboxhub , https://x.com/profgospelinc (suggested for this project: @ecoinboxhub). Other provided accounts: LinkedIn https://www.linkedin.com/company/eco-inbox-hub , Instagram https://www.instagram.com/ecoinboxhub , TikTok https://www.tiktok.com/@ecoinboxhub . NOTE: account profile URLs are NOT post URLs; a DIRECT post URL is still required.
 
 ## What I built
 
