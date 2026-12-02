@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiGiHub Tech Solutions - Home</title>
+  <meta name="description" content="DiGiHub Tech Solutions builds fast, accessible websites for small businesses, schools, and community organisations.">
+  <meta name="author" content="DiGiHub Tech Solutions">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1>
+      <a href="index.html">
+        <img src="images/logo.png" alt="" width="48" height="48">
+        DiGiHub Tech Solutions
+      </a>
+    </h1>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pages/application.html">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ Welcome / hero ============ -->
+    <section aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">We build fast, accessible websites in plain HTML</h2>
+
+      <figure>
+        <img src="images/hero.jpg"
+             alt="Two web developers sitting at a shared desk, one writing HTML on a laptop while the other reviews a printed website plan."
+             width="800" height="420">
+        <figcaption>Figure 1: Our team planning and building a website for a local bakery.</figcaption>
+      </figure>
+
+      <p>
+        <strong>Welcome to DiGiHub Tech Solutions.</strong> We are a small studio that builds
+        websites for small businesses, schools, churches, and community groups. Every website we
+        ship is written in <em>clean, valid HTML first</em>, so it loads quickly and works for
+        everyone.
+      </p>
+      <p>
+        No heavy frameworks, no page builders, and no code you cannot read. Just clear structure,
+        meaningful content, and pages that work on old phones, new laptops, and screen readers alike.
+      </p>
+
+      <ul>
+        <li><a href="services.html">See everything we offer on our services page</a></li>
+        <li><a href="pages/application.html">Apply to join our apprentice programme</a> (child folder)</li>
+        <li><a href="mailto:hello@digihubtech.example">Email the team at hello@digihubtech.example</a></li>
+        <li>Call us on <a href="tel:+2348012345678">+234&nbsp;801&nbsp;234&nbsp;5678</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web">Read the MDN beginner guide to the web</a> (external)</li>
+      </ul>
+    </section>
+
+    <!-- ============ What we do ============ -->
+    <section id="what-we-do" aria-labelledby="what-we-do-heading">
+      <h2 id="what-we-do-heading">What we do</h2>
+      <ul>
+        <li><a href="services.html#websites">Business websites</a> - five page sites with contact forms.</li>
+        <li><a href="services.html#audits">Accessibility audits</a> - we find and fix what blocks real users.</li>
+        <li><a href="services.html#training">HTML training</a> - small group classes for beginners.</li>
+        <li><a href="services.html#care">Website care plans</a> - monthly updates, backups, and checks.</li>
+      </ul>
+
+      <h3>How a project runs</h3>
+      <ol>
+        <li>You send us a message describing what you need.</li>
+        <li>We send a simple written plan with a price and a date.</li>
+        <li>We design the pages and agree on the wording with you.</li>
+        <li>We build the site in plain HTML and test it in several browsers.</li>
+        <li>We launch, then stay on to help you keep the content fresh.</li>
+      </ol>
+    </section>
+
+    <!-- ============ Listen ============ -->
+    <section id="listen" aria-labelledby="listen-heading">
+      <h2 id="listen-heading">Listen: why we love plain HTML</h2>
+      <p>Press play for a short greeting from our founder.</p>
+
+      <audio controls preload="metadata">
+        <source src="media/welcome-audio.mp3" type="audio/mpeg">
+        Your browser cannot play embedded audio.
+        <a href="media/welcome-audio.mp3">Download the greeting instead</a>, or read the
+        transcript below.
+      </audio>
+
+      <p>
+        <strong>Transcript:</strong> "Hello and welcome to DiGiHub Tech Solutions. We believe a
+        website should be simple, fast, and open to everyone. Thank you for visiting."
+      </p>
+    </section>
+
+    <!-- ============ Blog preview ============ -->
+    <section id="blog-preview" aria-labelledby="blog-preview-heading">
+      <h2 id="blog-preview-heading">Recent from our blog</h2>
+
+      <article>
+        <h3>Five HTML tags that make a page easier to read</h3>
+        <p><time datetime="2026-10-12">12 October 2026</time></p>
+        <p>
+          Headings, paragraphs, lists, quotes, and emphasis do most of the work on a page.
+          <strong>Good structure is free accessibility.</strong>
+        </p>
+        <p><a href="blog.html#html-tags">Read the full article</a> (fragment link to our blog)</p>
+      </article>
+
+      <article>
+        <h3>Why we never use tables to lay out a page</h3>
+        <p><time datetime="2026-10-05">5 October 2026</time></p>
+        <p>
+          Tables are wonderful for numbers and data, but <em>terrible</em> for arranging page
+          sections. Here is what we use instead.
+        </p>
+        <p><a href="blog.html#tables">Read the full article</a></p>
+      </article>
+
+      <p><a href="blog.html">Browse all articles on the blog</a></p>
+    </section>
+
+    <!-- ============ Products ============ -->
+    <section id="products" class="products" aria-labelledby="products-heading">
+      <h2 id="products-heading">Products</h2>
+      <p>Starter hardware for your next project. Selectors in <code>style.css</code> target every product, its title, its price, the featured product, and the buttons - no extra classes added just to dodge selectors.</p>
+
+      <ul class="product-list">
+        <li class="product featured">
+          <img src="images/laptop.svg" alt="Laptop" width="240" height="160">
+          <h3 class="product-title">Laptop</h3>
+          <p class="product-price">$899.00</p>
+          <button type="button">Add to cart</button>
+          <span class="badge">Featured</span>
+        </li>
+        <li class="product">
+          <img src="images/keyboard.svg" alt="Keyboard" width="240" height="160">
+          <h3 class="product-title">Keyboard</h3>
+          <p class="product-price">$79.00</p>
+          <button type="button">Add to cart</button>
+        </li>
+        <li class="product">
+          <img src="images/mouse.svg" alt="Mouse" width="240" height="160">
+          <h3 class="product-title">Mouse</h3>
+          <p class="product-price">$29.00</p>
+          <button type="button" disabled>Sold out</button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Complementary page-level information -->
+    <aside aria-labelledby="quick-facts-heading">
+      <h2 id="quick-facts-heading">Quick facts</h2>
+      <ul>
+        <li>Founded in 2021 in Yaba, Lagos.</li>
+        <li>More than 60 websites delivered.</li>
+        <li>First consultation always free.</li>
+        <li>Three free apprentice places every six months.</li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <footer>
+    <h2>Contact DiGiHub Tech Solutions</h2>
+    <address>
+      14 Ada Street, Yaba, Lagos<br>
+      Email: <a href="mailto:hello@digihubtech.example">hello@digihubtech.example</a><br>
+      Phone: <a href="tel:+2348012345678">+234&nbsp;801&nbsp;234&nbsp;5678</a>
+    </address>
+    <ul>
+      <li><a href="https://validator.w3.org/nu/">Check any page with the W3C Nu HTML Checker</a> (external)</li>
+      <li><a href="#top">Back to the top of this page</a> (fragment)</li>
+    </ul>
+    <p>&copy; 2026 DiGiHub Tech Solutions. Built with plain HTML and an external stylesheet - no JavaScript.</p>
+  </footer>
+
+</body>
+</html>

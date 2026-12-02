@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" aria-label="Laptop">
+  <rect x="30" y="24" width="180" height="112" rx="8" fill="#1f2937"/>
+  <rect x="40" y="34" width="160" height="92" rx="4" fill="#e5e7eb"/>
+  <rect x="52" y="44" width="136" height="72" rx="2" fill="#bfdbfe"/>
+  <rect x="12" y="132" width="216" height="12" rx="6" fill="#374151"/>
+  <circle cx="120" cy="156" r="3" fill="#9ca3af"/>
+</svg>

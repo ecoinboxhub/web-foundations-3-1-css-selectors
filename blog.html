@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | DiGiHub Tech Solutions</title>
+  <meta name="description" content="Plain language articles about HTML, accessibility, and running a small website, written by DiGiHub Tech Solutions.">
+</head>
+<body id="top">
+
+  <header>
+    <h1>
+      <a href="index.html">
+        <img src="images/logo.png" alt="" width="48" height="48">
+        DiGiHub Tech Solutions
+      </a>
+    </h1>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pages/application.html">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest articles</h2>
+
+      <article id="html-tags">
+        <h3>Five HTML tags that make a page easier to read</h3>
+        <p><time datetime="2026-10-12">12 October 2026</time> by <em>Rita Bello</em></p>
+
+        <figure>
+          <img src="images/blog-workshop.jpg"
+               alt="A trainer pointing at a large screen showing HTML tags while five seated students follow along on their laptops."
+               width="800" height="420">
+          <figcaption>Figure 1: Our Saturday HTML workshop, where this article started as a handout.</figcaption>
+        </figure>
+
+        <p>
+          Most pages are written as one giant block of text, and readers give up before the second
+          line. Five tags fix almost all of that: <strong>h2</strong> for section titles,
+          <strong>p</strong> for paragraphs, <strong>ul</strong> for lists of items with no order,
+          <strong>ol</strong> for steps, and <strong>blockquote</strong> for someone else's words.
+        </p>
+        <p>
+          These tags are not decoration. Screen reader users jump between headings to find things
+          quickly, exactly the way you skim a book by its chapter titles.
+          <em>Structure is accessibility you get for free.</em>
+        </p>
+        <p><a href="https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals">Learn more about text fundamentals on MDN</a> (external).</p>
+      </article>
+
+      <article id="tables">
+        <h3>Why we never use tables to lay out a page</h3>
+        <p><time datetime="2026-10-05">5 October 2026</time> by <em>Tunde Okoye</em></p>
+        <p>
+          Years ago, designers arranged whole pages inside table cells because it was the only tool
+          that worked. Today it is a trap: a screen reader reads a layout table cell by cell and
+          the meaning of the page falls apart.
+        </p>
+        <p>
+          Use <strong>header, main, section, article, aside, and footer</strong> instead. They tell
+          both browsers and assistive technology what each part of the page is for, and they cost
+          nothing. Keep tables for what they are brilliant at: rows and columns of real data, like
+          our <a href="services.html#pricing">price table</a>.
+        </p>
+      </article>
+
+      <article id="alt-text">
+        <h3>Writing alternative text that is actually useful</h3>
+        <p><time datetime="2026-09-28">28 September 2026</time> by <em>Rita Bello</em></p>
+        <p>
+          Alternative text should describe <em>why the image is on the page</em>. Writing
+          <code>alt="image"</code> is the same as saying nothing. If the picture carries no
+          meaning - a decorative line, a background flourish - then
+          <strong>alt=""</strong> is correct, and the screen reader will simply skip it.
+        </p>
+        <p>Ask yourself two questions before writing any alt text:</p>
+        <ol>
+          <li>If I could only read this text aloud, would the listener understand the point?</li>
+          <li>Is this picture purely decoration? If yes, empty the alt attribute.</li>
+        </ol>
+        <p><a href="contact.html">Send us your alt text questions</a> and we will answer them here.</p>
+      </article>
+    </section>
+
+    <section id="start-a-blog" aria-labelledby="start-blog-heading">
+      <h2 id="start-blog-heading">Start your own blog in five steps</h2>
+      <ol>
+        <li>Write your first article in a plain text editor.</li>
+        <li>Wrap it in a valid HTML document with a title and a language.</li>
+        <li>Give it one h1, a few h2 sections, and short paragraphs.</li>
+        <li>Add your article to a simple list on your blog page.</li>
+        <li>Check it with the <a href="https://validator.w3.org/nu/">W3C Nu HTML Checker</a> before you publish.</li>
+      </ol>
+
+      <h3>Topics we will cover next</h3>
+      <ul>
+        <li>Form validation without a single line of JavaScript.</li>
+        <li>Choosing between a link and a button.</li>
+        <li>Relative paths, child folders, and parent folders.</li>
+      </ul>
+      <p><a href="pages/application.html">Apply to our apprentice programme</a> if you would like to write with us (child folder).</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <h2>Contact DiGiHub Tech Solutions</h2>
+    <address>
+      14 Ada Street, Yaba, Lagos<br>
+      Email: <a href="mailto:hello@digihubtech.example">hello@digihubtech.example</a><br>
+      Phone: <a href="tel:+2348012345678">+234 801 234 5678</a>
+    </address>
+    <p><a href="#top">Back to the top of this page</a></p>
+    <p>&copy; 2026 DiGiHub Tech Solutions. Built with plain HTML - no CSS, no JavaScript.</p>
+  </footer>
+
+</body>
+</html>

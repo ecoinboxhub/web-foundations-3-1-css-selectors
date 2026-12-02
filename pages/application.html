@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apprentice Application | DiGiHub Tech Solutions</title>
+  <meta name="description" content="Apply for the DiGiHub six month HTML apprentice programme. Every field is labelled, grouped, and constrained with native HTML.">
+</head>
+<body id="top">
+
+  <header>
+    <h1>
+      <a href="../index.html">
+        <img src="../images/logo.png" alt="" width="48" height="48">
+        DiGiHub Tech Solutions
+      </a>
+    </h1>
+    <!-- This page lives in a child folder, so every sibling page is reached
+         with the parent-folder path "../". -->
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="application.html" aria-current="page">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Six month apprentice programme</h2>
+      <p>
+        Every six months we take in <strong>three beginners</strong> and teach them HTML from an
+        empty file. You do not need a computer of your own to apply - we provide one for the length
+        of the programme.
+      </p>
+      <p>
+        Read <a href="../about.html#values">what we value</a> and check
+        <a href="../services.html#training">what our training normally costs</a> before you decide.
+        Apprentices are trained free of charge.
+      </p>
+    </section>
+
+    <section id="application-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Application form</h2>
+
+      <!--
+        ACTION AND METHOD (documented on purpose):
+        - action="https://example.com/applications" is where the application would be sent.
+        - method="post" is used because the form holds personal data, so the values stay out
+          of the address bar, the browser history, and the server logs.
+        This is a course exercise: nothing is sent, stored, or shared.
+      -->
+      <form action="https://example.com/applications" method="post">
+
+        <fieldset>
+          <legend>About you</legend>
+
+          <p>
+            <label for="applicant-name">Full name (required):</label>
+            <input type="text" id="applicant-name" name="applicant_name" autocomplete="name" minlength="2" maxlength="60" required>
+          </p>
+          <p>
+            <label for="applicant-email">Email address (required):</label>
+            <input type="email" id="applicant-email" name="applicant_email" autocomplete="email" maxlength="100" required>
+          </p>
+          <p>
+            <label for="portfolio-url">Portfolio or GitHub URL (optional):</label>
+            <input type="url" id="portfolio-url" name="portfolio_url" placeholder="https://github.com/your-name" maxlength="150">
+          </p>
+          <fieldset>
+            <legend>Your current level</legend>
+            <p>
+              <input type="radio" id="level-none" name="level" value="none" required>
+              <label for="level-none">I have never written code</label>
+            </p>
+            <p>
+              <input type="radio" id="level-some" name="level" value="some">
+              <label for="level-some">I have tried HTML on my own</label>
+            </p>
+            <p>
+              <input type="radio" id="level-built" name="level" value="built">
+              <label for="level-built">I have already built a small page</label>
+            </p>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>About the programme</legend>
+
+          <p>
+            <label for="start-date">When would you like to start? (required):</label>
+            <input type="date" id="start-date" name="start_date" min="2026-11-01" max="2027-06-30" required>
+          </p>
+
+          <fieldset>
+            <legend>Days you can attend (tick every day that works)</legend>
+            <p>
+              <input type="checkbox" id="day-mon-wed" name="days" value="mon-wed">
+              <label for="day-mon-wed">Monday and Wednesday</label>
+            </p>
+            <p>
+              <input type="checkbox" id="day-tue-thu" name="days" value="tue-thu">
+              <label for="day-tue-thu">Tuesday and Thursday</label>
+            </p>
+            <p>
+              <input type="checkbox" id="day-saturday" name="days" value="saturday">
+              <label for="day-saturday">Saturday</label>
+            </p>
+          </fieldset>
+
+          <p>
+            <label for="motivation">Why do you want a place? (required, 50 to 400 characters):</label><br>
+            <textarea id="motivation" name="motivation" rows="6" cols="50"
+                      minlength="50" maxlength="400" required>Tell us what you hope to learn during the six months and what you would like to build afterwards.</textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="commitment" name="commitment" value="accepted" required>
+            <label for="commitment">I can attend at least 90% of the sessions and I accept the programme rules. (required)</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit application</button>
+        </p>
+      </form>
+    </section>
+
+    <section id="next" aria-labelledby="next-heading">
+      <h2 id="next-heading">What happens next</h2>
+      <ol>
+        <li>We read every application within one week.</li>
+        <li>We email shortlisted applicants for a 20 minute chat.</li>
+        <li>Places are confirmed on the first Monday of the month.</li>
+      </ol>
+      <p>
+        Questions first? <a href="../contact.html">Contact us</a>,
+        <a href="mailto:mentorship@digihubtech.example">email the mentorship team</a>, or
+        <a href="#top">return to the top of this page</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <h2>Contact DiGiHub Tech Solutions</h2>
+    <address>
+      14 Ada Street, Yaba, Lagos<br>
+      Email: <a href="mailto:hello@digihubtech.example">hello@digihubtech.example</a><br>
+      Phone: <a href="tel:+2348012345678">+234 801 234 5678</a>
+    </address>
+    <p><a href="../index.html">Back to the home page</a> (parent folder path)</p>
+    <p>&copy; 2026 DiGiHub Tech Solutions. Built with plain HTML - no CSS, no JavaScript.</p>
+  </footer>
+
+</body>
+</html>

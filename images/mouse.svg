@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" aria-label="Mouse">
+  <ellipse cx="120" cy="140" rx="70" ry="14" fill="#e5e7eb"/>
+  <path d="M60 100 C60 60 84 30 120 30 C156 30 180 60 180 100 L180 110 C180 122 162 130 120 130 C78 130 60 122 60 110 Z" fill="#f9fafb" stroke="#9ca3af" stroke-width="3"/>
+  <line x1="120" y1="30" x2="120" y2="86" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="112" y="40" width="16" height="28" rx="8" fill="#d1d5db"/>
+</svg>
