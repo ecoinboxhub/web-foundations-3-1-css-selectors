@@ -3,8 +3,8 @@ Name: Ibrahim
 Assignment number: 3.1 — Style an HTML Page and Prove Your Selectors
 GitHub repository URL: https://github.com/ecoinboxhub/web-foundations-3-1-css-selectors
 Live preview URL: https://ecoinboxhub.github.io/web-foundations-3-1-css-selectors/
-Compulsory platform: X (post requirement) — see note in Direct social post URL
-Direct social post URL: PENDING — student to publish one X post (before/after screenshots + three things learned + link to work) and paste the direct post URL here. Public X account acceptable; no personal identification required.
+Compulsory platform: X (assignment 3.1 requirement). Note: the course Social Posting Policy also asks for one public post on each of X, LinkedIn, Instagram, Facebook and TikTok plus two final launch posts; only X is graded for THIS assignment.
+Direct social post URL: PENDING — I cannot post to X from this environment (no X credentials / no X tool). Ready-to-post draft + images below; student publishes and pastes the DIRECT post URL here. Public X account acceptable; no personal identification required.
 
 ## What I built
 
@@ -49,3 +49,17 @@ Two recurring issues:
 - Screenshots: `screenshots/before.png`, `screenshots/after.png`. X post (pending user publication) must show before-and-after screenshots.
 - Required exercise/game proof: `evidence/css-diner-completion.png`, `evidence/css-diner-progress.json`, `evidence/css-diner-automation.mjs`.
 - Relevant report file: `ANSWERS.md`, this `SUBMISSION.md`, `README.md`.
+
+## Ready-to-post X draft (student publishes; paste direct post URL above)
+
+Attach `screenshots/before.png` and `screenshots/after.png` (before = original Module 02 HTML, after = styled with external CSS).
+
+Text:
+> Assignment 3.1 (Module 03, Web & Developer Foundations): transformed my Module 02 HTML page into a presentable site with a single external `style.css`. Added a products section (Laptop, Keyboard, Mouse), a featured product, a disabled button, and selectors for :first-child / :last-child / :hover / :disabled / ::first-letter. Completed CSS Diner 32/32. Work: https://ecoinboxhub.github.io/web-foundations-3-1-css-selectors/  Repo: https://github.com/ecoinboxhub/web-foundations-3-1-css-selectors
+>
+> Three things I learned:
+> 1) Selectors, not extra classes, should do targeting (:first-child, :last-child, :disabled, :hover, ::first-letter; descendant `A B` vs child `A > B`; element vs class vs ID).
+> 2) External stylesheet + no inline styles keeps HTML clean; cascade + specificity decides what wins.
+> 3) Real `<button>`, `disabled`, `:focus-visible`, `aria-current` and `prefers-reduced-motion` keep a styled page accessible.
+
+No passwords, API keys, private addresses, personal phone numbers or third-party data. Original work; publicly viewable.
